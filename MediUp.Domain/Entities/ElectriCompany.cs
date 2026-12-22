@@ -1,4 +1,4 @@
-﻿namespace MediUp.Domain.Entities;
+namespace MediUp.Domain.Entities;
 public class ElectriCompany : BaseEntity
 {
 
@@ -11,6 +11,7 @@ public class ElectriCompany : BaseEntity
     public string? PostalCode { get; set; }
     public string? ContactEmail { get; set; }
     public string? ContactPhone { get; set; }
+    public string? ManualMaintenancePeriods { get; private set; }
     public string? ContractNumber { get; set; }
     public virtual ICollection<SystemLigther> SystemLigthers { get; set; } = new List<SystemLigther>();
     public virtual ICollection<Agent> Agents { get; set; } = new List<Agent>();
