@@ -504,6 +504,12 @@ namespace MediUp.Infrastructure.Migrations
                     b.Property<string>("IpAddress")
                         .HasColumnType("longtext");
 
+                    b.Property<DateOnly?>("DisconnectedOn")
+                        .HasColumnType("date");
+
+                    b.Property<string>("DisconnectionReason")
+                        .HasColumnType("longtext");
+
                     b.Property<bool>("IsPrincipal")
                         .HasColumnType("tinyint(1)");
 

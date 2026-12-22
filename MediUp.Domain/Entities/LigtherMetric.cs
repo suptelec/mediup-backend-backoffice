@@ -1,4 +1,4 @@
-﻿namespace MediUp.Domain.Entities;
+namespace MediUp.Domain.Entities;
 public class LigtherMetric : BaseEntity
 {
     public string Serial { get; set; } = null!;
@@ -20,6 +20,8 @@ public class LigtherMetric : BaseEntity
     public string? UrlPicture { get; set; }
     public string? Address { get; set; }
     public string? Reference { get; set; }
+    public DateOnly? DisconnectedOn { get; set; }
+    public string? DisconnectionReason { get; set; }
     public bool IsPrincipal { get; set; }
     public string? PrincipalCode { get; set; }
     public string? UrlCertificate { get; set; }
